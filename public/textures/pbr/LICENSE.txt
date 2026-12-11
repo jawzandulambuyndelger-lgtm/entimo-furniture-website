@@ -1,0 +1,7 @@
+ambientCG PBR material photographs and maps: CC0 1.0 Universal.
+https://docs.ambientcg.com/license/
+Poly Haven studio HDRI: CC0 1.0 Universal.
+https://polyhaven.com/license
+https://creativecommons.org/publicdomain/zero/1.0/
+Micro-surface maps: generated for the ENTIMO demonstration website.
+These assets do not establish ENTIMO material availability or verified wood species.

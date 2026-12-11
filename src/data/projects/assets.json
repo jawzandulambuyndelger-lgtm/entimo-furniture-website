@@ -1,0 +1,652 @@
+{
+  "archive": "assets/originals/entimo-photo.zip",
+  "source": "Client-supplied entimo photo.zip",
+  "logo": {
+    "original": "assets/originals/entimo-photo/entimo photo/logo.jpg",
+    "sha256": "76c9bd7768b165c8190fca0110134425e163f1f9b58b5f9530a533e134f3a023",
+    "width": 200,
+    "height": 200,
+    "display": "/brand/entimo-logo.png",
+    "displayWidth": 177,
+    "displayHeight": 83
+  },
+  "photos": [
+    {
+      "id": "casa-da-vinci-127-01",
+      "project": "casa-da-vinci-127",
+      "src": "/images/projects/condo-villa/casa-da-vinci-127/casa-da-vinci-127-01.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci 127mkb.jpg",
+      "sha256": "c86aca09a5b3bc557572116bf6df2d3d98554ea31c0964d179d323964d54e1f1",
+      "width": 1595,
+      "height": 2048,
+      "originalBytes": 256586,
+      "optimizedBytes": 216786
+    },
+    {
+      "id": "casa-da-vinci-127-02",
+      "project": "casa-da-vinci-127",
+      "src": "/images/projects/condo-villa/casa-da-vinci-127/casa-da-vinci-127-02.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci 127mkb1.jpg",
+      "sha256": "4f43be1a6edfeed7dd22d48ffaca357fda5ccf7dd1469458222dd09e6ab092d2",
+      "width": 1595,
+      "height": 2048,
+      "originalBytes": 212582,
+      "optimizedBytes": 177044
+    },
+    {
+      "id": "casa-da-vinci-127-03",
+      "project": "casa-da-vinci-127",
+      "src": "/images/projects/condo-villa/casa-da-vinci-127/casa-da-vinci-127-03.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci 127mkb2.jpg",
+      "sha256": "5c502915ceca5e679f49b39e754b19949a34dca947456116769cb821966d0266",
+      "width": 1595,
+      "height": 2048,
+      "originalBytes": 246701,
+      "optimizedBytes": 209238
+    },
+    {
+      "id": "casa-da-vinci-127-04",
+      "project": "casa-da-vinci-127",
+      "src": "/images/projects/condo-villa/casa-da-vinci-127/casa-da-vinci-127-04.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci 127mkb3.jpg",
+      "sha256": "e8138cc79e7905d2ea847746a73b866ca9cb58c91dac7dd76944de814e278a4c",
+      "width": 1595,
+      "height": 2048,
+      "originalBytes": 253716,
+      "optimizedBytes": 195312
+    },
+    {
+      "id": "casa-da-vinci-127-05",
+      "project": "casa-da-vinci-127",
+      "src": "/images/projects/condo-villa/casa-da-vinci-127/casa-da-vinci-127-05.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci 127mkb4.jpg",
+      "sha256": "3419e852d3c04a4e1f29f412f307762b0379bd7adcadadcee135c34af53ca5b1",
+      "width": 1595,
+      "height": 2048,
+      "originalBytes": 222231,
+      "optimizedBytes": 209184
+    },
+    {
+      "id": "casa-da-vinci-127-06",
+      "project": "casa-da-vinci-127",
+      "src": "/images/projects/condo-villa/casa-da-vinci-127/casa-da-vinci-127-06.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci 127mkb5.jpg",
+      "sha256": "1e5c2a2c643a7a72a04ecc3639bd32dfcaafa01fd5ba5da326b274df40f1d683",
+      "width": 1595,
+      "height": 2048,
+      "originalBytes": 282532,
+      "optimizedBytes": 271836
+    },
+    {
+      "id": "casa-da-vinci-260-01",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-01.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв.jpg",
+      "sha256": "debb7bf509dda84dca5719a8db689793fcad7aabd24ba59bfdbf5a56141d587f",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 211426,
+      "optimizedBytes": 204550
+    },
+    {
+      "id": "casa-da-vinci-260-02",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-02.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв1.jpg",
+      "sha256": "015a8f4b90cfa9fd1442c3573f9aa3a89f8db752a962b5848da5e916ec44f1ac",
+      "width": 2048,
+      "height": 1267,
+      "originalBytes": 217614,
+      "optimizedBytes": 218502
+    },
+    {
+      "id": "casa-da-vinci-260-03",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-03.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв2.jpg",
+      "sha256": "5611372a72d59f88bd1cc14d9f59567bbdef069cc64d1af5d2af3cbd6f5b38e8",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 241613,
+      "optimizedBytes": 225496
+    },
+    {
+      "id": "casa-da-vinci-260-04",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-04.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв3.jpg",
+      "sha256": "5307d5a1782c31c34803d2905e29a793d53d50f9d4f8beb6441d785572a13cb6",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 259387,
+      "optimizedBytes": 239590
+    },
+    {
+      "id": "casa-da-vinci-260-05",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-05.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв4.jpg",
+      "sha256": "99e0a3190b908e8cd0d62f20a9f046cd677a974649366bcb12b13e4bf4bb8e83",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 179806,
+      "optimizedBytes": 172570
+    },
+    {
+      "id": "casa-da-vinci-260-06",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-06.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв6.jpg",
+      "sha256": "13939bd9047b5d8917a2da03677555a77a16a8443e4fdc13d1b9f373aeafd5e4",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 302688,
+      "optimizedBytes": 305050
+    },
+    {
+      "id": "casa-da-vinci-260-07",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-07.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв7.jpg",
+      "sha256": "7b85b304bc3f15e9466b770555e36952a5272dc8a8fdd1d9b0c0900ad597f218",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 276134,
+      "optimizedBytes": 254012
+    },
+    {
+      "id": "casa-da-vinci-260-08",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-08.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв8.jpg",
+      "sha256": "6cd9dcedf0141164a0184163003f352e31c6ddac0fd5650e6a707b6fc284eac4",
+      "width": 2048,
+      "height": 1214,
+      "originalBytes": 260655,
+      "optimizedBytes": 278080
+    },
+    {
+      "id": "casa-da-vinci-260-09",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-09.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв9.jpg",
+      "sha256": "b4aa3974cdc0db369489c5aca868a250c0b9691d3934e4ba7d4658419b92fd60",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 262721,
+      "optimizedBytes": 268654
+    },
+    {
+      "id": "casa-da-vinci-260-10",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-10.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв10.jpg",
+      "sha256": "f80bad043dc8f913775a7928eb4dc6395f1a498a5a37e9e0ee91a1dcd86583fc",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 281066,
+      "optimizedBytes": 321956
+    },
+    {
+      "id": "casa-da-vinci-260-11",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-11.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв11.jpg",
+      "sha256": "e879f1eb4f53e63eaf52bd19969dee28838885330ddef6c4f4503bfa714f7687",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 295268,
+      "optimizedBytes": 300326
+    },
+    {
+      "id": "casa-da-vinci-260-12",
+      "project": "casa-da-vinci-260",
+      "src": "/images/projects/condo-villa/casa-da-vinci-260/casa-da-vinci-260-12.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/Condo Villa 260 мкв12.jpg",
+      "sha256": "76e4a42e349f55431097e09c66231275d3ba41ba3b79331d9fa161592d6e00d2",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 236401,
+      "optimizedBytes": 238908
+    },
+    {
+      "id": "garden-city-01",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-01.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city.jpg",
+      "sha256": "414d65afb3744ce1e1bd641e23e422c036883553ac42e3efe50a833b666fc6d0",
+      "width": 2048,
+      "height": 1536,
+      "originalBytes": 336428,
+      "optimizedBytes": 392430
+    },
+    {
+      "id": "garden-city-02",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-02.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city1.jpg",
+      "sha256": "e5330bbb8951a4154254c04e03f8013feb9c4f18c2597fe419ebcfbc8a69c75b",
+      "width": 2048,
+      "height": 1429,
+      "originalBytes": 387717,
+      "optimizedBytes": 477114
+    },
+    {
+      "id": "garden-city-03",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-03.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city2.jpg",
+      "sha256": "444fe852a95fd60117dcc34e99ef7763c76f32c6b968d374c8175e394a7e85e8",
+      "width": 1757,
+      "height": 2048,
+      "originalBytes": 486519,
+      "optimizedBytes": 607368
+    },
+    {
+      "id": "garden-city-04",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-04.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city3.jpg",
+      "sha256": "d6ddaefd0a01df2dfe117f4054e4efa60a0f230556ae3def9f9afd0dca5a8c9c",
+      "width": 2048,
+      "height": 1691,
+      "originalBytes": 474052,
+      "optimizedBytes": 568352
+    },
+    {
+      "id": "garden-city-05",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-05.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city4.jpg",
+      "sha256": "ac0f1e449a746e4b2e169cd551e427e437b2a760aa3f95eb2e6842ae5cca22bf",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 269109,
+      "optimizedBytes": 294830
+    },
+    {
+      "id": "garden-city-06",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-06.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city5.jpg",
+      "sha256": "40143a0b146467c49425b8c600cc29936313b94dd68c240e788658ba079b6e0b",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 274001,
+      "optimizedBytes": 304588
+    },
+    {
+      "id": "garden-city-07",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-07.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city6.jpg",
+      "sha256": "5533ce7b103a78b92ebf574324c269ac93a733238f5920d594dfded6f7a41776",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 226957,
+      "optimizedBytes": 238130
+    },
+    {
+      "id": "garden-city-08",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-08.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city7.jpg",
+      "sha256": "4fac62ff68d0aa8f349c8332ba7fed9a6b735a7e836fbf6a50ab309782eaae40",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 348429,
+      "optimizedBytes": 402484
+    },
+    {
+      "id": "garden-city-09",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-09.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city8.jpg",
+      "sha256": "726263b267e83f646a59fe45f903754e422e8c2f9a7845868e65c0f0a23a7a27",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 214144,
+      "optimizedBytes": 221884
+    },
+    {
+      "id": "garden-city-10",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-10.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city9.jpg",
+      "sha256": "a2e78b95c909b5aa1c40ea5fe51bdc4e845fcd23526108a287cc70cd89f03a7c",
+      "width": 1365,
+      "height": 2048,
+      "originalBytes": 111630,
+      "optimizedBytes": 81778
+    },
+    {
+      "id": "garden-city-11",
+      "project": "garden-city",
+      "src": "/images/projects/garden-city/garden-city-11.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/garden city10.jpg",
+      "sha256": "7b8ed6c4f25e1702d730143f03a352387db68a565b421f9694a05d1cd617b878",
+      "width": 2048,
+      "height": 1486,
+      "originalBytes": 331504,
+      "optimizedBytes": 354738
+    },
+    {
+      "id": "mandala-garden-01",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-01.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв.jpg",
+      "sha256": "8bce2c8d4415dded63fb85b9cac3e8a741e8c4fbcbec4bcb545792bc0031da4f",
+      "width": 1920,
+      "height": 1920,
+      "originalBytes": 261253,
+      "optimizedBytes": 251398
+    },
+    {
+      "id": "mandala-garden-02",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-02.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв1.jpg",
+      "sha256": "4bf74eaa47cf48f9ded692a1b211c95145e9f72067b39fa18aad280b532d5cb5",
+      "width": 2048,
+      "height": 1632,
+      "originalBytes": 226600,
+      "optimizedBytes": 199626
+    },
+    {
+      "id": "mandala-garden-03",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-03.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв2.jpg",
+      "sha256": "7246c78b8af10a42c0f8690ae65aa2f4e872c49c91903ec9d119645e120f1291",
+      "width": 2048,
+      "height": 1547,
+      "originalBytes": 218737,
+      "optimizedBytes": 198616
+    },
+    {
+      "id": "mandala-garden-04",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-04.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв3.jpg",
+      "sha256": "d1d50ea3b4426e01ab56c16c8d7aa244741991c8cbd8d43d3fe4bbc43bbfa91b",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 271296,
+      "optimizedBytes": 271130
+    },
+    {
+      "id": "mandala-garden-05",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-05.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв4.jpg",
+      "sha256": "f5c826f37d6faa0b7e3da94ed736dc5a599ab540899d744b127e2e1069c76f06",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 200303,
+      "optimizedBytes": 174662
+    },
+    {
+      "id": "mandala-garden-06",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-06.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв5.jpg",
+      "sha256": "018657ec12c9391fb36583f543c7bde110a608ae1af5ef58b4872e2bc23043b3",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 140171,
+      "optimizedBytes": 110446
+    },
+    {
+      "id": "mandala-garden-07",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-07.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв6.jpg",
+      "sha256": "61587a9cf11c7723c0208004e096ae92ef0a8794f7e995800274f61a3dbe2a28",
+      "width": 2048,
+      "height": 1536,
+      "originalBytes": 197159,
+      "optimizedBytes": 182160
+    },
+    {
+      "id": "mandala-garden-08",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-08.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв7.jpg",
+      "sha256": "0a195dbbe3337589280c1c790c6ad4b3e1d9ebcd4d256e1853f362d45d451b32",
+      "width": 2048,
+      "height": 1536,
+      "originalBytes": 195170,
+      "optimizedBytes": 183958
+    },
+    {
+      "id": "mandala-garden-09",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-09.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв8.jpg",
+      "sha256": "d8314677399b6b440217a0de63a2284b1a2a807dee9bdb3e34a774fab3fbbd54",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 292199,
+      "optimizedBytes": 291946
+    },
+    {
+      "id": "mandala-garden-10",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-10.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв9.jpg",
+      "sha256": "8f3d67020387c49d3de34a7e05d34f312f58bd91f9a8d1e12d5a274644ed0302",
+      "width": 1573,
+      "height": 2048,
+      "originalBytes": 140863,
+      "optimizedBytes": 113656
+    },
+    {
+      "id": "mandala-garden-11",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-11.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв10.jpg",
+      "sha256": "3ac5e68459a94ea50d0c0ce78970599257be1a14dfaeb7a094cb6361bb0464c7",
+      "width": 1536,
+      "height": 2048,
+      "originalBytes": 129809,
+      "optimizedBytes": 101606
+    },
+    {
+      "id": "mandala-garden-12",
+      "project": "mandala-garden",
+      "src": "/images/projects/mandala-garden/mandala-garden-12.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/MANDALA GARDEN 125мкв11.jpg",
+      "sha256": "8da106c883b7a7b19777417b9339723490996b6de733ca846fdfa1f59d4f91d3",
+      "width": 2048,
+      "height": 1365,
+      "originalBytes": 178386,
+      "optimizedBytes": 149132
+    },
+    {
+      "id": "river-plaza-01",
+      "project": "river-plaza",
+      "src": "/images/projects/river-plaza/river-plaza-01.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/NCD River plaza.jpg",
+      "sha256": "f27a54aa69e717d21faaed1fd61ed7c61022866ad3732abe825a165e0ef12fff",
+      "width": 1080,
+      "height": 1350,
+      "originalBytes": 152037,
+      "optimizedBytes": 162562
+    },
+    {
+      "id": "vega-city-01",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-01.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city 4.jpg",
+      "sha256": "858fd79e50523cfc3ad1a323cd98e25ec8849548b4aa51182848c171e9845369",
+      "width": 958,
+      "height": 1642,
+      "originalBytes": 137237,
+      "optimizedBytes": 145182
+    },
+    {
+      "id": "vega-city-02",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-02.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city.jpg",
+      "sha256": "d49c330e137d6af00d4ff21ba460f0c22f8d164185bc81a2fec5924f7d09b44a",
+      "width": 1492,
+      "height": 1054,
+      "originalBytes": 140666,
+      "optimizedBytes": 139640
+    },
+    {
+      "id": "vega-city-03",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-03.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city1.jpg",
+      "sha256": "ade627ae11380982c3c2d4645206ebe8aef95e0bf6378b34c1e2c0c7cbd0dfdf",
+      "width": 1675,
+      "height": 939,
+      "originalBytes": 124128,
+      "optimizedBytes": 119674
+    },
+    {
+      "id": "vega-city-04",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-04.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city2.jpg",
+      "sha256": "a4b113cf7f7ddd829cdc8c7d7ef597552d74e52703c7cf6a3e9957d623a60580",
+      "width": 941,
+      "height": 1672,
+      "originalBytes": 112974,
+      "optimizedBytes": 124120
+    },
+    {
+      "id": "vega-city-05",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-05.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city3.jpg",
+      "sha256": "71b2ce94838078c9eacb5a6954bf98da14d93b0ed9654d9eed0fede075b36c7b",
+      "width": 1086,
+      "height": 1448,
+      "originalBytes": 107142,
+      "optimizedBytes": 95360
+    },
+    {
+      "id": "vega-city-06",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-06.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city5.jpg",
+      "sha256": "a9dc8f891cd73f597cf4b1edffb2d689e338a71b2985ecbc5195f504d5e26d97",
+      "width": 941,
+      "height": 1672,
+      "originalBytes": 105181,
+      "optimizedBytes": 104548
+    },
+    {
+      "id": "vega-city-07",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-07.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city6.jpg",
+      "sha256": "e6c8480ca51335cbbf03ca414ac960d0b4a1a6abf6fbd1515e8beb0fa08985f4",
+      "width": 941,
+      "height": 1672,
+      "originalBytes": 105427,
+      "optimizedBytes": 100824
+    },
+    {
+      "id": "vega-city-08",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-08.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city7.jpg",
+      "sha256": "8131279f4d296611ff1a923b3678bcb2f9b3c5c31bb12645cce9983162546e8a",
+      "width": 941,
+      "height": 1672,
+      "originalBytes": 129937,
+      "optimizedBytes": 125630
+    },
+    {
+      "id": "vega-city-09",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-09.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city8.jpg",
+      "sha256": "9fa1fa8dbf0cc400751c56be676a91bda17036dd0e1aed9a23ee6e2ff35c66a5",
+      "width": 1086,
+      "height": 1448,
+      "originalBytes": 99535,
+      "optimizedBytes": 78622
+    },
+    {
+      "id": "vega-city-10",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-10.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city9.jpg",
+      "sha256": "28688d9c7b9a2ef96ca546165c83b3dfe958db743fc27873a02c2c5276736a5d",
+      "width": 897,
+      "height": 1754,
+      "originalBytes": 136477,
+      "optimizedBytes": 123836
+    },
+    {
+      "id": "vega-city-11",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-11.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city10.jpg",
+      "sha256": "590ab1b4d39686c9d73b8bc1dc12b9306c08718d71422a76908176df18d99c76",
+      "width": 901,
+      "height": 1746,
+      "originalBytes": 102720,
+      "optimizedBytes": 89950
+    },
+    {
+      "id": "vega-city-12",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-12.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city11.jpg",
+      "sha256": "9e3c89124f9cd956fc96c6c156c67f347fa2aa028e826dd884ed0d8b1fba0ed0",
+      "width": 941,
+      "height": 1672,
+      "originalBytes": 107088,
+      "optimizedBytes": 99880
+    },
+    {
+      "id": "vega-city-13",
+      "project": "vega-city",
+      "src": "/images/projects/vega-city/vega-city-13.webp",
+      "original": "assets/originals/entimo-photo/entimo photo/vega city12.jpg",
+      "sha256": "51b1489299848917ff1bebae0ccd9af0ccfec3e311abd2c905332dce34ebac74",
+      "width": 941,
+      "height": 1672,
+      "originalBytes": 122312,
+      "optimizedBytes": 107876
+    }
+  ],
+  "unassigned": [
+    {
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci.jpg",
+      "sha256": "a4b6380c93fb0d9968308d8a19b9aaeff10cd5907b1389182eb82ed79e989ae0",
+      "reason": "Unqualified Casa Da Vinci files. Client instructed to keep unassigned until confirmed."
+    },
+    {
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci1.jpg",
+      "sha256": "6f9b1acf85045be1fb1d0dfe0053999d43869479b40aa820cbc53b6bc0594750",
+      "reason": "Unqualified Casa Da Vinci files. Client instructed to keep unassigned until confirmed."
+    },
+    {
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci2.jpg",
+      "sha256": "83290752dd9727266009e40b261a213bbacd3ab30f5c9fb0cad43ea98ed2ccc9",
+      "reason": "Unqualified Casa Da Vinci files. Client instructed to keep unassigned until confirmed."
+    },
+    {
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci3.jpg",
+      "sha256": "98fe6b97b301ece1816c11c46ec30353627e9261754dd5a74defdf81eb01debf",
+      "reason": "Unqualified Casa Da Vinci files. Client instructed to keep unassigned until confirmed."
+    },
+    {
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci4.jpg",
+      "sha256": "4fcf1c767ac6c4893117e77db4b64dea954681b107a466a54db55ae6dc7bbe80",
+      "reason": "Unqualified Casa Da Vinci files. Client instructed to keep unassigned until confirmed."
+    },
+    {
+      "original": "assets/originals/entimo-photo/entimo photo/casa da vinci5.jpg",
+      "sha256": "2652add475f14de77cebc7d64d12701d2e36ba0125bc7e13ba4099866e6b5d80",
+      "reason": "Unqualified Casa Da Vinci files. Client instructed to keep unassigned until confirmed."
+    }
+  ]
+}

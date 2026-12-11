@@ -1,0 +1,164 @@
+[
+  {
+    "category": "kitchen",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 30904,
+    "meshCount": 130,
+    "bounds": [
+      2.47,
+      0.924,
+      0.962
+    ],
+    "bytes": 472624,
+    "source": "assets/blender/kitchen.blend",
+    "model": "/models/kitchen/demo.glb",
+    "components": [
+      "cabinet_body",
+      "cabinet_door",
+      "drawer_front",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  },
+  {
+    "category": "wardrobe",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 22872,
+    "meshCount": 90,
+    "bounds": [
+      2.112,
+      2.339,
+      0.651
+    ],
+    "bytes": 345768,
+    "source": "assets/blender/wardrobe.blend",
+    "model": "/models/wardrobe/demo.glb",
+    "components": [
+      "cabinet_body",
+      "cabinet_door",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  },
+  {
+    "category": "living-room",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 23772,
+    "meshCount": 105,
+    "bounds": [
+      2.222,
+      0.73,
+      0.5105
+    ],
+    "bytes": 376788,
+    "source": "assets/blender/living-room.blend",
+    "model": "/models/living-room/demo.glb",
+    "components": [
+      "cabinet_body",
+      "cabinet_door",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  },
+  {
+    "category": "bedroom",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 11404,
+    "meshCount": 45,
+    "bounds": [
+      0.66,
+      0.606,
+      0.525
+    ],
+    "bytes": 170364,
+    "source": "assets/blender/bedroom.blend",
+    "model": "/models/bedroom/demo.glb",
+    "components": [
+      "cabinet_body",
+      "drawer_front",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  },
+  {
+    "category": "bathroom",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 21220,
+    "meshCount": 79,
+    "bounds": [
+      1.443,
+      1.1697,
+      0.593
+    ],
+    "bytes": 319032,
+    "source": "assets/blender/bathroom.blend",
+    "model": "/models/bathroom/demo.glb",
+    "components": [
+      "cabinet_body",
+      "cabinet_door",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  },
+  {
+    "category": "entrance",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 10824,
+    "meshCount": 46,
+    "bounds": [
+      1.625,
+      0.842,
+      0.447
+    ],
+    "bytes": 164312,
+    "source": "assets/blender/entrance.blend",
+    "model": "/models/entrance/demo.glb",
+    "components": [
+      "cabinet_body",
+      "drawer_front",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  },
+  {
+    "category": "custom",
+    "isDemo": true,
+    "generator": "4.5.3 LTS",
+    "triangles": 19772,
+    "meshCount": 81,
+    "bounds": [
+      1.938,
+      2.078,
+      0.412
+    ],
+    "bytes": 314924,
+    "source": "assets/blender/custom.blend",
+    "model": "/models/custom/demo.glb",
+    "components": [
+      "cabinet_body",
+      "cabinet_door",
+      "countertop",
+      "handle",
+      "shelf",
+      "decorative_panel"
+    ]
+  }
+]

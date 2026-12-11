@@ -1,0 +1,95 @@
+{
+  "license": "CC0-1.0",
+  "note": "Independent demonstration finishes; not ENTIMO inventory or verified wood species.",
+  "assets": [
+    {
+      "asset": "Wood050",
+      "map": "color",
+      "source": "https://ambientcg.com/get?file=Wood050_4K-JPG.zip",
+      "sha256": "7ab19b92c214819e23b6baecf97b8a6fbbc4fdfc930db655c932cc84c4a8d196",
+      "page": "https://ambientcg.com/a/Wood050"
+    },
+    {
+      "asset": "Wood050",
+      "map": "normal",
+      "source": "https://ambientcg.com/get?file=Wood050_4K-JPG.zip",
+      "sha256": "7ab19b92c214819e23b6baecf97b8a6fbbc4fdfc930db655c932cc84c4a8d196",
+      "page": "https://ambientcg.com/a/Wood050"
+    },
+    {
+      "asset": "Wood050",
+      "map": "arm",
+      "source": "https://ambientcg.com/get?file=Wood050_4K-JPG.zip",
+      "sha256": "7ab19b92c214819e23b6baecf97b8a6fbbc4fdfc930db655c932cc84c4a8d196",
+      "page": "https://ambientcg.com/a/Wood050"
+    },
+    {
+      "asset": "Wood051",
+      "map": "color",
+      "source": "https://ambientcg.com/get?file=Wood051_4K-JPG.zip",
+      "sha256": "68695e75142d5ebd582cd9e4287e827b91cc1ae0be6c700ceab4811ad260e314",
+      "page": "https://ambientcg.com/a/Wood051"
+    },
+    {
+      "asset": "Wood051",
+      "map": "normal",
+      "source": "https://ambientcg.com/get?file=Wood051_4K-JPG.zip",
+      "sha256": "68695e75142d5ebd582cd9e4287e827b91cc1ae0be6c700ceab4811ad260e314",
+      "page": "https://ambientcg.com/a/Wood051"
+    },
+    {
+      "asset": "Wood051",
+      "map": "arm",
+      "source": "https://ambientcg.com/get?file=Wood051_4K-JPG.zip",
+      "sha256": "68695e75142d5ebd582cd9e4287e827b91cc1ae0be6c700ceab4811ad260e314",
+      "page": "https://ambientcg.com/a/Wood051"
+    },
+    {
+      "asset": "Marble012",
+      "map": "color",
+      "source": "https://ambientcg.com/get?file=Marble012_4K-JPG.zip",
+      "sha256": "3aeb5bd63a9371d5638c33c61d715683bdab30234d3d23a8029ca9fe6e35fc59",
+      "page": "https://ambientcg.com/a/Marble012"
+    },
+    {
+      "asset": "Marble012",
+      "map": "normal",
+      "source": "https://ambientcg.com/get?file=Marble012_4K-JPG.zip",
+      "sha256": "3aeb5bd63a9371d5638c33c61d715683bdab30234d3d23a8029ca9fe6e35fc59",
+      "page": "https://ambientcg.com/a/Marble012"
+    },
+    {
+      "asset": "Marble012",
+      "map": "arm",
+      "source": "https://ambientcg.com/get?file=Marble012_4K-JPG.zip",
+      "sha256": "3aeb5bd63a9371d5638c33c61d715683bdab30234d3d23a8029ca9fe6e35fc59",
+      "page": "https://ambientcg.com/a/Marble012"
+    },
+    {
+      "asset": "Marble004",
+      "map": "color",
+      "source": "https://ambientcg.com/get?file=Marble004_4K-JPG.zip",
+      "sha256": "19426b7619583dbdaa35201c627103c6ed9ed10f97e364629626087709a72f55",
+      "page": "https://ambientcg.com/a/Marble004"
+    },
+    {
+      "asset": "Marble004",
+      "map": "normal",
+      "source": "https://ambientcg.com/get?file=Marble004_4K-JPG.zip",
+      "sha256": "19426b7619583dbdaa35201c627103c6ed9ed10f97e364629626087709a72f55",
+      "page": "https://ambientcg.com/a/Marble004"
+    },
+    {
+      "asset": "Marble004",
+      "map": "arm",
+      "source": "https://ambientcg.com/get?file=Marble004_4K-JPG.zip",
+      "sha256": "19426b7619583dbdaa35201c627103c6ed9ed10f97e364629626087709a72f55",
+      "page": "https://ambientcg.com/a/Marble004"
+    },
+    {
+      "asset": "studio_small_09",
+      "source": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/studio_small_09_1k.hdr",
+      "page": "https://polyhaven.com/a/studio_small_09"
+    }
+  ]
+}
